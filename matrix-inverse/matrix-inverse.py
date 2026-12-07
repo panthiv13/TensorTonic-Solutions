@@ -1,16 +1,12 @@
+
 import numpy as np
 
 def matrix_inverse(A: list) -> np.ndarray | None:
-    """
-    Returns the inverse as a NumPy array, or None.
-    """
 
     A = np.array(A, dtype=float)
     n = len(A)
 
-    I = np.eye(n)
-
-    M = np.concatenate((A, I), axis=1)
+    M = np.concatenate((A, np.eye(n)), axis=1)
 
     for i in range(n):
 
@@ -23,10 +19,11 @@ def matrix_inverse(A: list) -> np.ndarray | None:
 
         M[i] = M[i] / M[i, i]
 
-        for j in range(n):
-            if j != i:
-                M[j] = M[j] - M[j, i] * M[i]
+        factors = M[:, i].copy()
+        factors[i] = 0
+
+        M = M - factors[:, None] * M[i]
 
     return M[:, n:]
 
-    pass
+pass
