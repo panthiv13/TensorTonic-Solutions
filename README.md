@@ -50,6 +50,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Multi-Head Causal Attention: Split and Merge |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-multi-head-attention |
 | Next-Token Cross-Entropy over a Batch |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-next-token-loss |
 | Count the Parameters of a GPT |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-parameter-count |
+| Temperature, Top-k and Top-p Sampling Filter |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-top-k-top-p |
 | Tokenization | Build a word-level Transformer tokenizer with fixed special-token IDs, sorted vocabulary entries, encoding, and decoding. | https://www.tensortonic.com/research/transformer/transformers-tokenization |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/panthi_v13)
